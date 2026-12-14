@@ -1,0 +1,428 @@
+┌ Info: Stated
+└   nthreads() = 1
+┌ Warning: using single thread, set more threads by passing --threads agrument to julia or setting JULIA_NUM_THREADS environment variable
+└ @ MocosSimLauncher ~/Workspace/MocosSimTemporalAdjustment/MocosSimLauncher/src/MocosSimLauncher.jl:72
+┌ Info: Parsed args
+│   cmd_args =
+│    Dict{String, Any} with 7 entries:
+│      "resume-from-checkpoint" => nothing
+│      "output-daily"           => "/Users/marcinbodych/Workspace/MocosSimTempo…
+│      "CONFIG"                 => "/Users/marcinbodych/Workspace/MocosSimTempo…
+│      "output-summary"         => nothing
+│      "output-params-dump"     => nothing
+│      "output-checkpoint"      => nothing
+└      "output-run-dump-prefix" => nothing
+┌ Info: loading population and setting up parameters
+└   params_seed = 568684823
+[ Info: 3.06
+┌ Warning: This file was written in a newer version of the JLD2 file format.
+│ Please consider updating JLD2.
+└ @ JLD2 ~/.julia/packages/JLD2/b0tI9/src/file_header.jl:35
+┌ Warning: This file was written with a different version of JLD2 that may not be compatible.
+│ Attempting to load data.
+└ @ JLD2 ~/.julia/packages/JLD2/b0tI9/src/file_header.jl:39
+[ Info: allocating simulation states
+┌ Info: starting simulation
+└   num_trajectories = 1
+[ Info: Immunizing
+[ Info: Executed 7224340 entires: immunized 0 individuals and enqueued 7224340 
+┌ Warning: end time (2.53915Q15f16) is smaller than start time (2.53915Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.53915Q15f16) is smaller than start time (2.53915Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (5.18671Q15f16) is smaller than start time (5.18671Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (5.18671Q15f16) is smaller than start time (5.18671Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.02101Q15f16) is smaller than start time (3.02101Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.02101Q15f16) is smaller than start time (3.02101Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.02101Q15f16) is smaller than start time (3.02101Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (3.02101Q15f16) is smaller than start time (3.02101Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (2.18845Q15f16) is smaller than start time (2.18845Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.18845Q15f16) is smaller than start time (2.18845Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.40375Q15f16) is smaller than start time (3.40375Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.40375Q15f16) is smaller than start time (3.40375Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (1.92841Q15f16) is smaller than start time (1.92841Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (1.92841Q15f16) is smaller than start time (1.92841Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.06871Q15f16) is smaller than start time (2.06871Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.06871Q15f16) is smaller than start time (2.06871Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (4.42859Q15f16) is smaller than start time (4.42859Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (4.42859Q15f16) is smaller than start time (4.42859Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.09125Q15f16) is smaller than start time (3.09125Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.09125Q15f16) is smaller than start time (3.09125Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.09125Q15f16) is smaller than start time (3.09125Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (3.09125Q15f16) is smaller than start time (3.09125Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (3.25629Q15f16) is smaller than start time (3.25629Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.25629Q15f16) is smaller than start time (3.25629Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.53076Q15f16) is smaller than start time (2.53076Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.53076Q15f16) is smaller than start time (2.53076Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (1.83258Q15f16) is smaller than start time (1.83258Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (1.83258Q15f16) is smaller than start time (1.83258Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (1.83258Q15f16) is smaller than start time (1.83258Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (1.83258Q15f16) is smaller than start time (1.83258Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (2.52609Q15f16) is smaller than start time (2.52609Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.52609Q15f16) is smaller than start time (2.52609Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (4.51456Q15f16) is smaller than start time (4.51456Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (4.51456Q15f16) is smaller than start time (4.51456Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.80191Q15f16) is smaller than start time (3.80191Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.80191Q15f16) is smaller than start time (3.80191Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.15508Q15f16) is smaller than start time (3.15508Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.15508Q15f16) is smaller than start time (3.15508Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (4.29091Q15f16) is smaller than start time (4.29091Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (4.29091Q15f16) is smaller than start time (4.29091Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.89107Q15f16) is smaller than start time (3.89107Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.89107Q15f16) is smaller than start time (3.89107Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (1.54088Q15f16) is smaller than start time (1.54088Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (1.54088Q15f16) is smaller than start time (1.54088Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (5.24001Q15f16) is smaller than start time (5.24001Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (5.24001Q15f16) is smaller than start time (5.24001Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.56393Q15f16) is smaller than start time (3.56393Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.56393Q15f16) is smaller than start time (3.56393Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.89511Q15f16) is smaller than start time (3.89511Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.89511Q15f16) is smaller than start time (3.89511Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.89511Q15f16) is smaller than start time (3.89511Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (3.89511Q15f16) is smaller than start time (3.89511Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (2.7525Q15f16) is smaller than start time (2.7525Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.7525Q15f16) is smaller than start time (2.7525Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.7525Q15f16) is smaller than start time (2.7525Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (2.7525Q15f16) is smaller than start time (2.7525Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (3.29869Q15f16) is smaller than start time (3.29869Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.29869Q15f16) is smaller than start time (3.29869Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (8.87804Q15f16) is smaller than start time (8.87804Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (8.87804Q15f16) is smaller than start time (8.87804Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.15204Q15f16) is smaller than start time (2.15204Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.15204Q15f16) is smaller than start time (2.15204Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (6.47771Q15f16) is smaller than start time (6.47771Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (6.47771Q15f16) is smaller than start time (6.47771Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.88794Q15f16) is smaller than start time (2.88794Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.88794Q15f16) is smaller than start time (2.88794Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (0.90086Q15f16) is smaller than start time (0.90086Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (0.90086Q15f16) is smaller than start time (0.90086Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (0.90086Q15f16) is smaller than start time (0.90086Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (0.90086Q15f16) is smaller than start time (0.90086Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (2.51868Q15f16) is smaller than start time (2.51868Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.51868Q15f16) is smaller than start time (2.51868Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (5.08578Q15f16) is smaller than start time (5.08578Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (5.08578Q15f16) is smaller than start time (5.08578Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.95723Q15f16) is smaller than start time (2.95723Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.95723Q15f16) is smaller than start time (2.95723Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.95723Q15f16) is smaller than start time (2.95723Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (2.95723Q15f16) is smaller than start time (2.95723Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (2.62961Q15f16) is smaller than start time (2.62961Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.62961Q15f16) is smaller than start time (2.62961Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (7.29471Q15f16) is smaller than start time (7.29471Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (7.29471Q15f16) is smaller than start time (7.29471Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.90904Q15f16) is smaller than start time (3.90904Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.90904Q15f16) is smaller than start time (3.90904Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.9644Q15f16) is smaller than start time (3.9644Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.9644Q15f16) is smaller than start time (3.9644Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.9644Q15f16) is smaller than start time (3.9644Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (3.9644Q15f16) is smaller than start time (3.9644Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (4.6657Q15f16) is smaller than start time (4.6657Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (4.6657Q15f16) is smaller than start time (4.6657Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.62082Q15f16) is smaller than start time (3.62082Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.62082Q15f16) is smaller than start time (3.62082Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.00136Q15f16) is smaller than start time (3.00136Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.00136Q15f16) is smaller than start time (3.00136Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (5.89584Q15f16) is smaller than start time (5.89584Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (5.89584Q15f16) is smaller than start time (5.89584Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.16797Q15f16) is smaller than start time (2.16797Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.16797Q15f16) is smaller than start time (2.16797Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.37311Q15f16) is smaller than start time (2.37311Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.37311Q15f16) is smaller than start time (2.37311Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.78979Q15f16) is smaller than start time (3.78979Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.78979Q15f16) is smaller than start time (3.78979Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.67615Q15f16) is smaller than start time (2.67615Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.67615Q15f16) is smaller than start time (2.67615Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (1.58791Q15f16) is smaller than start time (1.58791Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (1.58791Q15f16) is smaller than start time (1.58791Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.45876Q15f16) is smaller than start time (3.45876Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.45876Q15f16) is smaller than start time (3.45876Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.50775Q15f16) is smaller than start time (3.50775Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.50775Q15f16) is smaller than start time (3.50775Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.50775Q15f16) is smaller than start time (3.50775Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (3.50775Q15f16) is smaller than start time (3.50775Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (1.98035Q15f16) is smaller than start time (1.98035Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (1.98035Q15f16) is smaller than start time (1.98035Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (1.98035Q15f16) is smaller than start time (1.98035Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (1.98035Q15f16) is smaller than start time (1.98035Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (2.15886Q15f16) is smaller than start time (2.15886Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.15886Q15f16) is smaller than start time (2.15886Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.15886Q15f16) is smaller than start time (2.15886Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (2.15886Q15f16) is smaller than start time (2.15886Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (5.56508Q15f16) is smaller than start time (5.56508Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (5.56508Q15f16) is smaller than start time (5.56508Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.51538Q15f16) is smaller than start time (2.51538Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.51538Q15f16) is smaller than start time (2.51538Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.51538Q15f16) is smaller than start time (2.51538Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (2.51538Q15f16) is smaller than start time (2.51538Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (4.97163Q15f16) is smaller than start time (4.97163Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (4.97163Q15f16) is smaller than start time (4.97163Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.42039Q15f16) is smaller than start time (3.42039Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.42039Q15f16) is smaller than start time (3.42039Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (4.34679Q15f16) is smaller than start time (4.34679Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (4.34679Q15f16) is smaller than start time (4.34679Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (4.416Q15f16) is smaller than start time (4.416Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (4.416Q15f16) is smaller than start time (4.416Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (4.86095Q15f16) is smaller than start time (4.86095Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (4.86095Q15f16) is smaller than start time (4.86095Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (4.7182Q15f16) is smaller than start time (4.7182Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (4.7182Q15f16) is smaller than start time (4.7182Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (1.54507Q15f16) is smaller than start time (1.54507Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (1.54507Q15f16) is smaller than start time (1.54507Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (6.90614Q15f16) is smaller than start time (6.90614Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (6.90614Q15f16) is smaller than start time (6.90614Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (6.90614Q15f16) is smaller than start time (6.90614Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (6.90614Q15f16) is smaller than start time (6.90614Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (10.34393Q15f16) is smaller than start time (10.34393Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (10.34393Q15f16) is smaller than start time (10.34393Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (5.30632Q15f16) is smaller than start time (5.30632Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (5.30632Q15f16) is smaller than start time (5.30632Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (5.30632Q15f16) is smaller than start time (5.30632Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (5.30632Q15f16) is smaller than start time (5.30632Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (4.09047Q15f16) is smaller than start time (4.09047Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (4.09047Q15f16) is smaller than start time (4.09047Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.8821Q15f16) is smaller than start time (3.8821Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.8821Q15f16) is smaller than start time (3.8821Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (6.68042Q15f16) is smaller than start time (6.68042Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (6.68042Q15f16) is smaller than start time (6.68042Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (6.68042Q15f16) is smaller than start time (6.68042Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (6.68042Q15f16) is smaller than start time (6.68042Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (3.93298Q15f16) is smaller than start time (3.93298Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.93298Q15f16) is smaller than start time (3.93298Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.93298Q15f16) is smaller than start time (3.93298Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (3.93298Q15f16) is smaller than start time (3.93298Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (12.68253Q15f16) is smaller than start time (12.68253Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (12.68253Q15f16) is smaller than start time (12.68253Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (5.2173Q15f16) is smaller than start time (5.2173Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (5.2173Q15f16) is smaller than start time (5.2173Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (5.2173Q15f16) is smaller than start time (5.2173Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (5.2173Q15f16) is smaller than start time (5.2173Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (9.99033Q15f16) is smaller than start time (9.99033Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (9.99033Q15f16) is smaller than start time (9.99033Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (6.517Q15f16) is smaller than start time (6.517Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (6.517Q15f16) is smaller than start time (6.517Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (6.517Q15f16) is smaller than start time (6.517Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (6.517Q15f16) is smaller than start time (6.517Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (3.10867Q15f16) is smaller than start time (3.10867Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.10867Q15f16) is smaller than start time (3.10867Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.03952Q15f16) is smaller than start time (2.03952Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.03952Q15f16) is smaller than start time (2.03952Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (2.48953Q15f16) is smaller than start time (2.48953Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (2.48953Q15f16) is smaller than start time (2.48953Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (4.43057Q15f16) is smaller than start time (4.43057Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (4.43057Q15f16) is smaller than start time (4.43057Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (1.96149Q15f16) is smaller than start time (1.96149Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (1.96149Q15f16) is smaller than start time (1.96149Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (4.10014Q15f16) is smaller than start time (4.10014Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (4.10014Q15f16) is smaller than start time (4.10014Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.259Q15f16) is smaller than start time (3.259Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.259Q15f16) is smaller than start time (3.259Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (4.16103Q15f16) is smaller than start time (4.16103Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (4.16103Q15f16) is smaller than start time (4.16103Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (4.16103Q15f16) is smaller than start time (4.16103Q15f16) in ClassContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:223
+┌ Warning: end time (4.16103Q15f16) is smaller than start time (4.16103Q15f16) in SchoolContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:288
+┌ Warning: end time (3.66895Q15f16) is smaller than start time (3.66895Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.66895Q15f16) is smaller than start time (3.66895Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (1.88463Q15f16) is smaller than start time (1.88463Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (1.88463Q15f16) is smaller than start time (1.88463Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.36998Q15f16) is smaller than start time (3.36998Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.36998Q15f16) is smaller than start time (3.36998Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
+┌ Warning: end time (3.82263Q15f16) is smaller than start time (3.82263Q15f16) in ConstantKernelContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:12
+┌ Warning: end time (3.82263Q15f16) is smaller than start time (3.82263Q15f16) in AgeCouplingContact
+└ @ MocosSim ~/.julia-1.7.0/packages/MocosSim/gGa2V/src/infection_kernels.jl:172
